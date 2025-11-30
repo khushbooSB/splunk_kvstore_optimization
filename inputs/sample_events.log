@@ -1,0 +1,5 @@
+2025-11-01T00:00:01Z host=web1 sourcetype=access_logs email=john.doe@example.com action=login
+2025-11-01T00:00:02Z host=web1 sourcetype=access_logs email=jane.smith@example.com action=logout
+2025-11-01T00:00:03Z host=web1 sourcetype=access_logs email=alice.brown@example.com action=view
+
+# This is a small sample of events. Replace with your real data for benchmarking.

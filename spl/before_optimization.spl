@@ -1,0 +1,4 @@
+# Before optimization: CSV lookup that causes repeated scans (representative)
+index=main sourcetype=access_logs
+| lookup user_enrichment.csv email OUTPUT user_type department status
+| stats count by email user_type department status

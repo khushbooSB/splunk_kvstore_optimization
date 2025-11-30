@@ -1,0 +1,4 @@
+# After optimization: KV Store lookup with indexed key retrieval
+index=main sourcetype=access_logs
+| lookup enrichment_lookup email OUTPUT user_type department status
+| stats count by email user_type department status
